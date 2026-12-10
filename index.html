@@ -504,6 +504,152 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 }
 </style>
 
+
+<style id="social-footer-and-services-update">
+.service-list{grid-template-columns:1fr 1fr}
+.service-card{min-height:145px}
+.footer-brand{flex-direction:column;gap:22px;min-height:220px}
+.footer-brand img{max-height:150px}
+.social-follow{width:100%;text-align:center}
+.social-heading{margin-bottom:14px;color:var(--accent);font-size:11px;font-weight:800;letter-spacing:3px}
+.social-links{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}
+.social-links a{display:flex;align-items:center;gap:7px;color:rgba(255,255,255,.78);font-size:12px;font-weight:700;text-decoration:none;transition:color .25s}
+.social-links a:hover{color:var(--accent)}
+.social-links svg{width:22px;height:22px;display:block}
+@media(max-width:900px){
+ body.mobile-device .footer-brand{gap:20px}
+ body.mobile-device .social-heading{font-size:13px}
+ body.mobile-device .social-links{gap:20px}
+ body.mobile-device .social-links a{font-size:14px}
+ body.mobile-device .social-links svg{width:24px;height:24px}
+}
+@media(max-width:600px){
+ .service-list{grid-template-columns:1fr!important}
+ .service-card{min-height:0}
+ .footer-brand{gap:16px!important}
+ .social-heading{font-size:10px!important;margin-bottom:10px}
+ .social-links{gap:13px}
+ .social-links a{font-size:10px!important;gap:5px}
+ .social-links svg{width:19px;height:19px}
+}
+</style>
+
+
+<style id="work-gallery-ui">
+.work-gallery-fab{position:fixed;z-index:45;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:15px;min-width:260px;min-height:64px;padding:17px 30px;border:1px solid rgba(255,255,255,.55);border-radius:100px;background:var(--accent);color:#080a09;box-shadow:0 12px 35px rgba(0,0,0,.5);font-family:'DM Sans',sans-serif;font-size:15px;font-weight:900;letter-spacing:2px;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.work-gallery-fab:hover{transform:translateX(-50%) translateY(-4px);box-shadow:0 16px 42px rgba(0,0,0,.65);background:#d0d8d2}
+.work-gallery-fab span{font-size:21px;line-height:1}
+.work-gallery-modal{max-width:1100px}
+.gallery-facebook-note{margin-top:13px;color:rgba(255,255,255,.72);font-size:14px;line-height:1.7}
+.gallery-facebook-note a{color:var(--accent);font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.gallery-facebook-note a:hover{color:#fff}
+.work-gallery-grid .popup-gallery-item{height:210px}
+@media(max-width:900px){.work-gallery-fab{bottom:14px;min-width:230px;min-height:56px;padding:14px 24px;font-size:14px;letter-spacing:1.5px}.work-gallery-grid .popup-gallery-item{height:170px}}
+@media(max-width:600px){.work-gallery-fab{bottom:12px;min-width:190px;min-height:43px;padding:10px 18px;font-size:11px;gap:9px;letter-spacing:1px}.work-gallery-fab span{font-size:16px}.work-gallery-grid .popup-gallery-item{height:115px}.gallery-facebook-note{font-size:12px;line-height:1.5}}
+</style>
+
+<style id="trust-and-quick-quote">
+
+/* PAPILDOMA PASITIKEJIMO IR GREITOS UZKLAUSOS SEKCIJA */
+.trust-section{position:relative;padding:90px 7%;background:linear-gradient(180deg,#0b0e0c 0%,#111713 52%,#080b09 100%);overflow:hidden}
+.trust-section:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 8% 15%,rgba(164,174,168,.10),transparent 35%),radial-gradient(ellipse at 95% 85%,rgba(164,174,168,.08),transparent 32%);pointer-events:none}
+.trust-inner{position:relative;max-width:1180px;margin:0 auto}
+.trust-kicker{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:4px;text-align:center}
+.trust-title{margin:13px 0 42px;text-align:center;font-family:'Barlow Condensed',sans-serif;font-size:clamp(42px,6vw,68px);line-height:.95;font-weight:900;text-transform:uppercase}
+.trust-title span{color:var(--accent)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.trust-card{position:relative;min-height:290px;padding:27px;border:1px solid rgba(164,174,168,.22);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.018));overflow:hidden;transition:transform .3s,border-color .3s,background .3s}
+.trust-card:hover{transform:translateY(-6px);border-color:rgba(164,174,168,.65);background:linear-gradient(145deg,rgba(164,174,168,.12),rgba(255,255,255,.025))}
+.trust-card-top{display:flex;align-items:center;gap:15px;margin-bottom:23px}
+.trust-icon{width:53px;height:53px;flex:0 0 53px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(164,174,168,.45);border-radius:15px;background:rgba(164,174,168,.12);color:var(--accent)}
+.trust-icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.trust-card h3{font-family:'Barlow Condensed',sans-serif;font-size:29px;line-height:1;text-transform:uppercase}
+.trust-card p{color:rgba(255,255,255,.68);font-size:14px;line-height:1.75}
+.trust-stat{display:flex;align-items:baseline;gap:10px;margin:8px 0 14px}
+.trust-stat strong{font-family:'Barlow Condensed',sans-serif;font-size:55px;line-height:.9;color:var(--accent)}
+.trust-stat span{font-size:12px;font-weight:800;letter-spacing:1.4px;color:rgba(255,255,255,.75);text-transform:uppercase}
+.trust-points{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.trust-points span{padding:7px 10px;border:1px solid rgba(164,174,168,.22);border-radius:100px;color:rgba(255,255,255,.72);font-size:10px;font-weight:800;letter-spacing:.7px}
+.trust-link{display:inline-flex;align-items:center;justify-content:center;min-height:43px;margin-top:20px;padding:11px 17px;border:1px solid rgba(164,174,168,.65);border-radius:100px;color:#fff;text-decoration:none;font-size:11px;font-weight:900;letter-spacing:1.2px;transition:.25s}
+.trust-link:hover{background:var(--accent);color:#080a09}
+.quick-quote{margin-top:24px;padding:clamp(25px,4vw,43px);border:1px solid rgba(164,174,168,.32);border-radius:22px;background:linear-gradient(115deg,rgba(164,174,168,.13),rgba(255,255,255,.025) 55%,rgba(0,0,0,.2));display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:center}
+.quick-quote-copy .trust-kicker{text-align:left}
+.quick-quote-copy h3{margin:13px 0;font-family:'Barlow Condensed',sans-serif;font-size:clamp(36px,4.5vw,54px);line-height:.95;text-transform:uppercase}
+.quick-quote-copy h3 span{color:var(--accent)}
+.quick-quote-copy p{color:rgba(255,255,255,.7);font-size:14px;line-height:1.75}
+.quick-quote-form{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.quick-quote-form input,.quick-quote-form select,.quick-quote-form textarea{width:100%;min-width:0;padding:14px 15px;border:1px solid rgba(255,255,255,.17);border-radius:11px;outline:none;background:rgba(0,0,0,.34);color:#fff;font:500 13px 'DM Sans',sans-serif}
+.quick-quote-form input:focus,.quick-quote-form select:focus,.quick-quote-form textarea:focus{border-color:var(--accent)}
+.quick-quote-form select option{background:#111;color:#fff}
+.quick-quote-form textarea{grid-column:1/-1;min-height:88px;resize:vertical}
+.quick-upload{grid-column:1/-1;display:flex;align-items:center;gap:13px;flex-wrap:wrap;padding:13px 15px;border:1px dashed rgba(164,174,168,.55);border-radius:11px;background:rgba(0,0,0,.2);cursor:pointer}
+.quick-upload input{display:none}
+.quick-upload-mark{width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:rgba(164,174,168,.15);color:var(--accent);font-size:21px}
+.quick-upload-copy{display:flex;flex-direction:column;gap:3px}
+.quick-upload-copy strong{font-size:12px;letter-spacing:.5px}
+.quick-upload-copy small{color:rgba(255,255,255,.5);font-size:11px}
+.quick-file-name{grid-column:1/-1;color:var(--accent);font-size:11px;overflow-wrap:anywhere}
+.quick-quote-submit{grid-column:1/-1;min-height:52px;padding:14px 20px;border:1px solid var(--accent);border-radius:100px;background:var(--accent);color:#080a09;font:900 12px 'DM Sans',sans-serif;letter-spacing:1.8px;cursor:pointer;transition:.25s}
+.quick-quote-submit:hover{background:transparent;color:#fff}
+.quick-quote-note{grid-column:1/-1;color:rgba(255,255,255,.45);font-size:10px;line-height:1.5}
+@media(max-width:900px){
+ .trust-section{padding:58px 6%}
+ .trust-grid{grid-template-columns:1fr;gap:12px}
+ .trust-card{min-height:0;padding:22px}
+ .trust-card-top{margin-bottom:15px}
+ .trust-card h3{font-size:27px}
+ .trust-card p{font-size:13px}
+ .trust-stat strong{font-size:47px}
+ .quick-quote{grid-template-columns:1fr;gap:22px;padding:24px}
+ .quick-quote-copy h3{font-size:42px}
+}
+@media(max-width:600px){
+ .trust-section{padding:43px 5%}
+ .trust-kicker{font-size:9px;letter-spacing:2.5px}
+ .trust-title{font-size:37px;margin:10px 0 25px}
+ .trust-card{padding:18px;border-radius:16px}
+ .trust-icon{width:44px;height:44px;flex-basis:44px;border-radius:12px}
+ .trust-icon svg{width:22px;height:22px}
+ .trust-card h3{font-size:24px}
+ .trust-card p{font-size:12px;line-height:1.6}
+ .trust-stat strong{font-size:42px}
+ .trust-points span{font-size:9px}
+ .trust-link{min-height:39px;font-size:10px}
+ .quick-quote{padding:19px;border-radius:16px}
+ .quick-quote-copy h3{font-size:35px}
+ .quick-quote-copy p{font-size:12px}
+ .quick-quote-form{grid-template-columns:1fr;gap:9px}
+ .quick-quote-form input,.quick-quote-form select,.quick-quote-form textarea{grid-column:1;padding:12px;font-size:12px}
+ .quick-upload,.quick-file-name,.quick-quote-submit,.quick-quote-note{grid-column:1}
+ .quick-quote-submit{min-height:46px;font-size:11px}
+}
+</style>
+
+<style id="quote-contact-and-header-update">
+/* Virsutine navigacija be atskiro uzklausos mygtuko */
+.topbar nav{gap:clamp(22px,4.5vw,68px)}
+.quick-phone-block{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.quick-phone-heading{grid-column:1/-1;margin-bottom:2px;color:var(--accent);font-size:10px;font-weight:900;letter-spacing:2px}
+.quick-phone-card{display:flex;flex-direction:column;gap:6px;min-width:0;padding:15px 16px;border:1px solid rgba(164,174,168,.32);border-radius:13px;background:rgba(0,0,0,.24);color:#fff;text-decoration:none;transition:.25s}
+.quick-phone-card:hover{border-color:var(--accent);background:rgba(164,174,168,.12);transform:translateY(-2px)}
+.quick-phone-label{color:rgba(255,255,255,.48);font-size:9px;font-weight:800;letter-spacing:1.5px}
+.quick-phone-card strong{font-size:clamp(14px,1.4vw,18px);white-space:nowrap}
+.quick-phone-action{color:var(--accent);font-size:9px;font-weight:900;letter-spacing:1.5px}
+@media(max-width:900px){
+ body.mobile-device .topbar{height:auto!important;min-height:88px!important;padding:10px 12px 15px!important}
+ body.mobile-device .topbar nav{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:auto auto!important;gap:7px 12px!important}
+ body.mobile-device .topbar nav a{grid-column:auto!important;grid-row:auto!important;min-height:34px!important;padding:7px 4px!important;font-size:13px!important;letter-spacing:1px!important}
+ .quick-phone-block{gap:8px;margin-top:20px}
+ .quick-phone-card{padding:14px}
+}
+@media(max-width:600px){
+ .quick-phone-block{grid-template-columns:1fr 1fr;gap:7px;margin-top:17px}
+ .quick-phone-heading{font-size:9px;letter-spacing:1.5px}
+ .quick-phone-card{padding:11px 9px;border-radius:10px;gap:5px}
+ .quick-phone-card strong{font-size:13px}
+ .quick-phone-label,.quick-phone-action{font-size:8px}
+}
+</style>
 </head>
 
 <body>
@@ -512,7 +658,6 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 <nav>
 <a href="#" data-open="servicesModal">PASLAUGOS</a>
 <a href="#" data-open="pricesModal">KAINORAŠTIS</a>
-<a href="#" class="contact-nav" data-open="contactModal">SUSISIEK!</a>
 <a href="#" data-open="hoursModal">DARBO LAIKAS</a>
 <a href="#" data-open="aboutModal">APIE MUS</a>
 </nav>
@@ -588,6 +733,74 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 </div>
 </div>
 
+<button type="button" class="work-gallery-fab" id="openWorkGallery">DARBŲ GALERIJA</button>
+
+<section class="trust-section" id="why-wheels-spark">
+ <div class="trust-inner">
+  <div class="trust-kicker">WHEELS SPARK · KAUNAS</div>
+  <h2 class="trust-title">KOKYBĖ, KURIA <span>GALITE PASITIKĖTI.</span></h2>
+  <div class="trust-grid">
+   <article class="trust-card">
+    <div class="trust-card-top">
+     <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="6"/><path d="m9.5 12 1.7 1.7 3.5-3.7"/></svg></div>
+     <h3>Mūsų patirtis</h3>
+    </div>
+    <div class="trust-stat"><strong>2020</strong><span>veiklos pradžia</span></div>
+    <p>Nuo automobilių kėbulų paruošimo ir dažymo iki specializuoto ratlankių remonto. Sukauptą patirtį nuolat pritaikome kiekviename darbe.</p>
+    <div class="trust-points"><span>KVALIFIKUOTA KOMANDA</span><span>DĖMESYS DETALĖMS</span></div>
+   </article>
+   <article class="trust-card">
+    <div class="trust-card-top">
+     <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11H4Z"/><path d="M8 20v-6h8v6M8 9h.01M12 9h.01M16 9h.01"/><path d="M3 20h18"/></svg></div>
+     <h3>Profesionali įranga</h3>
+    </div>
+    <div class="trust-stat"><strong>HBC</strong><span>System technologija</span></div>
+    <p>Ratlankių remontui ir dažymui naudojame modernią danišką „HBC System“ įrangą bei „HBC Coating OEM“ dažų sistemą.</p>
+    <div class="trust-points"><span>WHEELRESTORE</span><span>OEM DAŽAI</span></div>
+   </article>
+   <article class="trust-card">
+    <div class="trust-card-top">
+     <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 3 14.8 8.7 21 9.6l-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></div>
+     <h3>Klientų atsiliepimai</h3>
+    </div>
+    <div class="trust-stat"><strong>JŪSŲ</strong><span>nuomonė svarbi</span></div>
+    <p>Pasitikėjimas kuriamas darbais ir klientų patirtimi. Kviečiame susipažinti su viešais atsiliepimais ir įvertinimais.</p>
+    <a class="trust-link" href="https://www.google.com/maps/search/?api=1&query=Wheels+Spark+Lak%C5%ABn%C5%B3+pl.+54+Kaunas" target="_blank" rel="noopener noreferrer">PERŽIŪRĖTI GOOGLE ATSILIEPIMUS ↗</a>
+   </article>
+  </div>
+  <div class="quick-quote" id="quick-quote">
+   <div class="quick-quote-copy">
+    <div class="trust-kicker">GREITAI IR PAPRASTAI</div>
+    <h3>NEŽINOTE, KIEK KAINUOS <span>REMONTAS?</span></h3>
+    <p>Atsiųskite trumpą informaciją ir, jei galite, pridėkite pažeidimo nuotrauką. Susipažinę su situacija galėsime susisiekti ir aptarti galimus sprendimus.</p>
+    <div class="quick-phone-block">
+     <div class="quick-phone-heading">ARBA SUSISIEKITE TELEFONU</div>
+     <a class="quick-phone-card" href="tel:+3706000000"><span class="quick-phone-label">WHEELS SPARK</span><strong>+370 600 0000</strong><span class="quick-phone-action">SKAMBINTI</span></a>
+     <a class="quick-phone-card" href="tel:+37060000001"><span class="quick-phone-label">WHEELS SPARK</span><strong>+370 600 00001</strong><span class="quick-phone-action">SKAMBINTI</span></a>
+    </div>
+   </div>
+   <form class="quick-quote-form" id="quickQuoteForm">
+    <input type="text" id="quickName" placeholder="Jūsų vardas" required>
+    <input type="text" id="quickContact" placeholder="Telefonas arba el. paštas" required>
+    <select id="quickService" required>
+     <option value="" disabled selected>Pasirinkite paslaugą</option>
+     <option>Ratlankių remontas</option><option>Ratlankių dažymas</option><option>Diamond Cut</option><option>Padangų montavimas ir balansavimas</option><option>Kėbulo paruošimas ir dažymas</option><option>Kita</option>
+    </select>
+    <input type="text" id="quickCar" placeholder="Automobilio modelis (nebūtina)">
+    <textarea id="quickMessage" placeholder="Trumpai aprašykite, ką reikėtų sutvarkyti..."></textarea>
+    <label class="quick-upload" for="quickPhoto">
+     <span class="quick-upload-mark">+</span>
+     <span class="quick-upload-copy"><strong>PRIDĖTI PAŽEIDIMO NUOTRAUKĄ</strong><small>Pasirinkite nuotrauką iš savo įrenginio</small></span>
+     <input type="file" id="quickPhoto" accept="image/*">
+    </label>
+    <div class="quick-file-name" id="quickFileName" aria-live="polite">Nuotrauka nepasirinkta</div>
+    <button class="quick-quote-submit" type="submit">SIŲSTI UŽKLAUSĄ</button>
+    <div class="quick-quote-note">Paspaudus mygtuką atsidarys jūsų el. pašto programa. Jei pasirinkote nuotrauką, pridėkite ją prie laiško rankiniu būdu.</div>
+   </form>
+  </div>
+ </div>
+</section>
+
 <footer class="footer-section">
 <div class="footer-line"></div>
 <div class="footer-grid">
@@ -598,6 +811,7 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 <div><span>Pirmadienis – penktadienis</span><strong>07:00–16:00</strong></div>
 <div><span>Šeštadienis</span><strong>Nedirbame</strong></div>
 <div><span>Sekmadienis</span><strong>Nedirbame</strong></div>
+<div><span>Atostogos</span><strong>nuo gruodžio 23 iki sausio 5</strong></div>
 </div>
 </div>
 
@@ -614,13 +828,30 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 <nav class="footer-menu">
 <a href="#" data-open="servicesModal">PASLAUGOS</a>
 <a href="#" data-open="pricesModal">KAINORAŠTIS</a>
-<a href="#" data-open="contactModal">SUSISIEK</a>
+<a href="#quick-quote" data-scroll-quote>SIŲSTI UŽKLAUSĄ</a>
 <a href="#" data-open="aboutModal">APIE MUS</a>
 </nav>
 </div>
 
 <div class="footer-brand">
 <img src="https://drive.google.com/thumbnail?id=1gwKQFlQa5xfLTP5lf5WGtI5diPfMwrLb&sz=w1000" alt="Wheels Spark logotipas">
+<div class="social-follow">
+<div class="social-heading">SEKITE MUS</div>
+<div class="social-links">
+<a href="https://www.instagram.com/wheelsspark/" target="_blank" rel="noopener noreferrer" aria-label="Wheels Spark Instagram">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.8" r="1.2" fill="currentColor"/></svg>
+<span>Instagram</span>
+</a>
+<a href="https://www.facebook.com/profile.php?id=61555855860076&locale=lt_LT" target="_blank" rel="noopener noreferrer" aria-label="Wheels Spark Facebook">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8z"/></svg>
+<span>Facebook</span>
+</a>
+<a href="https://www.tiktok.com/@wheels.spark" target="_blank" rel="noopener noreferrer" aria-label="Wheels Spark TikTok">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.6 8.2a7.1 7.1 0 0 1-4.3-1.4v7.1a5.8 5.8 0 1 1-5-5.7v3.2a2.7 2.7 0 1 0 1.8 2.5V2.5h3.2c.2 2.1 1.8 3.8 4.3 4.1z"/></svg>
+<span>TikTok</span>
+</a>
+</div>
+</div>
 </div>
 </div>
 <div class="footer-copyright"><span>© 2026 WHEELS SPARK. VISOS TEISĖS SAUGOMOS.</span></div>
@@ -632,21 +863,19 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 <div class="modal-box">
 <button class="modal-close" data-close>×</button>
 <h2 class="modal-title">MŪSŲ <span>PASLAUGOS.</span></h2>
-<p class="modal-intro">Specializuojamės ratlankių atnaujinimo, remonto ir dažymo darbuose. Taip pat atliekame padangų montavimo bei kitus susijusius darbus. Kiekvienai situacijai parenkame tinkamiausią sprendimą.</p>
+<p class="modal-intro">Specializuojamės ratlankių ir kėbulų atnaujinimo, remonto ir dažymo darbuose. Taip pat atliekame padangų montavimo bei kitus susijusius darbus. Kiekvienai situacijai parenkame tinkamiausią sprendimą.</p>
 <div class="modal-divider"></div>
 <div class="service-list">
-<div class="service-card"><h3>Ratlankių dažymas</h3><p>Ratlankių paviršiaus atnaujinimas, spalvos keitimas ir dažymas.</p></div>
-<div class="service-card"><h3>Ratlankių remontas ir lyginimas</h3><p>Pažeidimų tvarkymas, ratlankių formos ir paviršiaus atkūrimas.</p></div>
-<div class="service-card"><h3>Diamond Cut CNC tekinimas</h3><p>Deimantinis ratlankių tekinimas modernia „Wheel Restore“ įranga.</p></div>
-<div class="service-card"><h3>Pilnas ratlankių dažymas</h3><p>Viso ratlankio paruošimas, dažymas ir galutinis padengimas.</p></div>
-<div class="service-card"><h3>Lokalus dažymas</h3><p>Atskirų pažeistų vietų remontas ir dažymas.</p></div>
-<div class="service-card"><h3>OEM dažų parinkimas</h3><p>Originalių ratlankių spalvų parinkimas naudojant dažų maišymo sistemą.</p></div>
-<div class="service-card"><h3>Padangų montavimas</h3><p>Padangų montavimo, ratų keitimo ir balansavimo darbai.</p></div>
-<div class="service-card"><h3>Kėbulo paruošimas dažymui</h3><p>Paviršiaus paruošimo, šlifavimo ir kitų paruošiamųjų darbų atlikimas.</p></div>
+<div class="service-card"><h3>Ratlankių tiesinimas</h3><p>Profesionalus ratlankių tiesinimas, užtikrinant, kad važiuojant nesigirdės mušimų.</p></div>
+<div class="service-card"><h3>Ratlankių dažymas</h3><p>Ratlankių paviršiaus atnaujinimas, spalvos keitimas ir kokybiškas dažymas šlapiuoju būdu..</p></div>
+<div class="service-card"><h3>Ratlankių tekinimas „Diamond Cut“ staklėmis</h3><p>Tikslus deimantinis ratlankių paviršiaus tekinimas moderniomis „Diamond Cut“ staklėmis iš „WheelRestore“.</p></div>
+<div class="service-card"><h3>Padangų montavimas – balansavimas</h3><p>Padangų montavimo ir ratų balansavimo darbai sklandžiam bei komfortiškam važiavimui.</p></div>
+<div class="service-card"><h3>Kėbulo paruošimas ir dažymas</h3><p>Kėbulo paviršiaus paruošimas, reikalingi paruošiamieji darbai ir dažymas.</p></div>
+<div class="service-card"><h3>Draudiminių įvykių registravimas</h3><p>Pagalba registruojant draudiminius įvykius ir tvarkant su jais susijusią informaciją.</p></div>
 </div>
 <div class="modal-divider"></div>
-<p class="modal-intro">Nežinote, kokio remonto reikia jūsų ratlankiui? Susisiekite su mumis – padėsime pasirinkti tinkamiausią sprendimą.</p>
-<button class="send-email-button" data-open="contactModal">GAUTI PASIŪLYMĄ</button>
+<p class="modal-intro">Norite sužinoti daugiau apie mūsų paslaugas? Atsiųskite užklausą – mielai jums padėsime.</p>
+<button type="button" class="send-email-button" data-scroll-quote>SIŲSTI UŽKLAUSĄ</button>
 </div>
 </div>
 
@@ -666,7 +895,7 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 <div class="price-row"><span class="price-name">OEM ratlankių dažų parinkimas</span><span class="price-value">Nuo 80 € / kg</span></div>
 </div>
 <div class="modal-divider"></div>
-<button class="send-email-button" data-open="contactModal">PASITEIRAUTI KAINOS</button>
+<button type="button" class="send-email-button" data-scroll-quote>PASITEIRAUTI KAINOS</button>
 </div>
 </div>
 
@@ -675,12 +904,12 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 <div class="modal-box">
 <button class="modal-close" data-close>×</button>
 <h2 class="modal-title">WHEELS <span>SPARK.</span></h2>
-<p class="modal-intro">Esame Kaune įsikūręs automobilių ratlankių remonto ir atnaujinimo servisas. Mūsų pagrindinė veiklos kryptis – profesionalus ratlankių remontas, dažymas ir modernus „Diamond Cut“ tekinimas.</p>
-<div class="about-highlight"><h3>DĖMESYS KIEKVIENAI DETALĖI</h3><p>Dirbame su profesionalia „Wheel Restore“ įranga ir OEM ratlankių dažų sistema. Tai leidžia tiksliai parinkti spalvas, kruopščiai atnaujinti ratlankių paviršius ir siekti kuo artimesnės originaliai gamyklinei išvaizdos.</p></div>
-<div class="about-highlight"><h3>MŪSŲ POŽIŪRIS</h3><p>Kiekvienas ratlankis turi savo būklę ir istoriją, todėl prieš pradedant darbus svarbu įvertinti pažeidimus ir pasirinkti tinkamą remonto būdą. Siekiame kokybiško rezultato, atsakingo darbo ir aiškaus bendravimo su klientu.</p></div>
+<p class="modal-intro">Wheels Spark misija – teikti aukšto profesionalumo paslaugas, būti patikimu partneriu savo klientams ir kurti tokią patirtį, dėl kurios norisi sugrįžti. Mūsų komandą sudaro kvalifikuoti specialistai, todėl galime pasiūlyti profesionalius ir optimaliausius sprendimus automobilio ratlankių bei kėbulo remonto ir atnaujinimo darbams.</p>
+<div class="about-highlight"><h3>MŪSŲ PATIRTIS IR ĮRANGA</h3><p>2020 m. pradėjome veiklą automobilių kėbulų paruošimo ir dažymo srityje. Sukaupę patirties Skandinavijos ratlankių remonto dirbtuvėse, šias žinias pritaikėme ir Lietuvoje – klientams pasiūlėme modernų ratlankių remontą bei dažymą, naudojant pažangią danišką „HBC System“ įrangą. Mūsų naudojamą sistemą sudaro „HBC WheelRestore“ ratlankių remonto mašinos ir „HBC Coating OEM“ ratlankių dažai.</p></div>
+<div class="about-highlight"><h3>RATLANKIŲ REMONTAS IR DAŽYMAS</h3><p>Atliekame visapusišką ratlankių remontą ir dažymą – galime sutvarkyti net ir vieną pažeistą ratlankį. Naudodami OEM dažų maišymo sistemą, tiksliai parenkame reikiamą spalvą ir siekiame atkurti originalią, gamyklinę ratlankio išvaizdą. Kiekvienam darbui skiriame dėmesį ir parenkame tinkamiausią sprendimą.</p></div>
 <div class="modal-divider"></div>
 <p class="modal-intro">Laukiame jūsų Lakūnų pl. 54, Kaune.</p>
-<button class="send-email-button" data-open="contactModal">SUSISIEKTI SU MUMIS</button>
+<button type="button" class="send-email-button" data-scroll-quote>SUSISIEKTI SU MUMIS</button>
 </div>
 </div>
 
@@ -730,6 +959,18 @@ body.mobile-device .arrow-button{width:75px;height:75px}
 <p class="modal-intro" id="detailDescription"></p>
 <div class="modal-divider"></div>
 <div class="popup-gallery" id="detailGallery"></div>
+</div>
+</div>
+
+<!-- VISŲ ATLIKTŲ DARBŲ GALERIJA -->
+<div class="modal-overlay" id="workGalleryModal">
+<div class="modal-box work-gallery-modal">
+<button class="modal-close" data-close>×</button>
+<h2 class="modal-title">DARBŲ <span>GALERIJA.</span></h2>
+<p class="modal-intro">Ratlankių, automobilio dalių paruošimo, remonto ir dažymo darbų nuotraukos.</p>
+<p class="gallery-facebook-note">Dar daugiau mūsų atliktų darbų nuotraukų galite pamatyti <a href="https://www.facebook.com/profile.php?id=61555855860076&amp;locale=lt_LT" target="_blank" rel="noopener noreferrer">Wheels Spark Facebook puslapyje</a>.</p>
+<div class="modal-divider"></div>
+<div class="popup-gallery work-gallery-grid" id="workGalleryGrid"></div>
 </div>
 </div>
 
@@ -804,6 +1045,19 @@ allModals.forEach(modal=>{
 modal.addEventListener('click',event=>{if(event.target===modal)closeModal(modal)});
 });
 
+document.querySelectorAll('[data-scroll-quote]').forEach(button=>{
+ button.addEventListener('click',event=>{
+  event.preventDefault();
+  allModals.forEach(modal=>{if(modal.classList.contains('open'))closeModal(modal)});
+  const quoteSection=document.getElementById('quick-quote');
+  if(quoteSection){
+   quoteSection.scrollIntoView({behavior:'smooth',block:'center'});
+   const firstField=document.getElementById('quickName');
+   if(firstField)firstField.focus({preventScroll:true});
+  }
+ });
+});
+
 const serviceDetails=[
 {
 title:'MONTAVIMAS, <span>BALANSAVIMAS</span> IR TIESINIMAS',
@@ -818,9 +1072,9 @@ images:[
 title:'DAŽYMAS <span>IR LAKAVIMAS</span>',
 description:'Dažymo ir lakavimo darbai prasideda nuo kruopštaus paviršiaus paruošimo. Parenkamas tinkamas atspalvis, paruošiama dažoma detalė ir atliekamas dažymas. Galutinis lakavimo sluoksnis suteikia paviršiui blizgesio bei apsaugą.',
 images:[
-'https://drive.google.com/thumbnail?id=17v0cQhvdrxox1carcTjoEzJzxa30bYou&sz=w1600',
-'https://drive.google.com/thumbnail?id=1XURIu7MEJgW8GPYSXBIABagNEHnIBJ9-&sz=w1600',
-'https://drive.google.com/thumbnail?id=1exYT6DaZz8lTU6obGZ3J-Rk_Dysvbt10&sz=w1600'
+'https://drive.google.com/thumbnail?id=1Bgep6o3q-kDiPRWsEHiW-0QzLYYeIazV&sz=w1600',
+'https://drive.google.com/thumbnail?id=1c032YZR2Ov-3cApb7r5hIz09-AGP3x5p&sz=w1600',
+'https://drive.google.com/thumbnail?id=1SoXsJyxDGZDHrP1KyWAJaeLh9QKnnPum&sz=w1600'
 ]
 },
 {
@@ -828,25 +1082,26 @@ title:'KĖBULO <span>PARUOŠIMAS</span>',
 description:'Tinkamas paviršiaus paruošimas yra vienas svarbiausių kokybiško dažymo etapų. Atliekami šlifavimo, nelygumų tvarkymo ir kiti paruošimo darbai. Kruopščiai paruoštas paviršius leidžia išgauti tolygų dažų sluoksnį ir estetišką galutinį vaizdą.',
 images:[
 'https://drive.google.com/thumbnail?id=14jJx2Z-3g5miR4pXwPZ9b_PhUdSb-Leo&sz=w1600',
-'https://drive.google.com/thumbnail?id=19jbWV77UyKzlVRFtT78wqWIY_FltpE7Z&sz=w1600'
+'https://drive.google.com/thumbnail?id=1YlNx_ZCbVHrgYdZDY0H2ZDxdKvFGjMiE&sz=w1600',
+'https://drive.google.com/thumbnail?id=1-DfJRSVVcRpDQfIAx8JeE1c12GVQfoT7&sz=w1600'
 ]
 },
 {
 title:'<span>DIAMOND</span> CUT',
 description:'Atliekame profesionalų ratlankių tekinimą moderniomis „Diamond Cut“ staklėmis ir dažymą šlapiu būdu. Naudojama „Wheel Restore“ technologija leidžia tiksliai atkurti originalų ratlankio paviršių, išryškinti jo dizaino linijas ir sugrąžinti gamyklinę išvaizdą.',
 images:[
-'https://drive.google.com/thumbnail?id=1uTFSxGNg9wJqco7NkVvBUi9oH4FG4Lpj&sz=w1600',
-'https://drive.google.com/thumbnail?id=1MCMzGx1DW5ZQExdUdAlujCtD18V9gOMM&sz=w1600',
-'https://drive.google.com/thumbnail?id=1fbxxftoz6BkoLy8C5vrW8c4YUXLxbWKQ&sz=w1600'
+'https://drive.google.com/thumbnail?id=1FE5BR1IBDh7rKZ1TbqFoKQgyu0NI5VP6&sz=w1600',
+'https://drive.google.com/thumbnail?id=10f7lZ9zKTHYH2Uok93RrpY-lT6BnZG4J&sz=w1600',
+'https://drive.google.com/thumbnail?id=1KUYq5lsaUmwTJFfpDbM9ZWyTEDIxEU6m&sz=w1600'
 ]
 },
 {
 title:'PILNAS <span>DAŽYMAS</span>',
 description:'Pilnas ratlankio dažymas – puikus pasirinkimas norint visiškai atnaujinti jo išvaizdą. Darbai apima paviršiaus paruošimą, dažymo procesą ir galutinį padengimą. Kruopščiai atliekamas kiekvienas etapas, siekiant išgauti tolygų atspalvį ir estetišką rezultatą.',
 images:[
-'https://drive.google.com/thumbnail?id=1jDuMuC_AFWcSHpBdqT6-p54jzfqaCluB&sz=w1600',
-'https://drive.google.com/thumbnail?id=1YL2f7wZXWNParp_x35Y0KyiWweqObP1V&sz=w1600',
-'https://drive.google.com/thumbnail?id=15c-bFYAlrTOoi29bBIpBoqqgOxfv1PGp&sz=w1600'
+'https://drive.google.com/thumbnail?id=1wFTIzYdPMT6rWUr8MmpgyoDoWeUhGq2X&sz=w1600',
+'https://drive.google.com/thumbnail?id=1nTnBHE3M6bpINc_fE5s__Kz37KvcFA-z&sz=w1600',
+'https://drive.google.com/thumbnail?id=1gXppULQDYv3Sru7mV7PD5F3P_bc9BYYZ&sz=w1600'
 ]
 },
 {
@@ -857,7 +1112,47 @@ images:[
 'https://drive.google.com/thumbnail?id=1cZWPYOF838hyFmN7sS1Ps93II3bTzz1T&sz=w1600'
 ]
 }
-];
+ ];
+
+const workGalleryGrid=document.getElementById('workGalleryGrid');
+const openWorkGalleryButton=document.getElementById('openWorkGallery');
+serviceDetails.forEach((service,serviceIndex)=>{
+ // Bendroje darbų galerijoje nerodome trijų ratų montavimo įrangos nuotraukų.
+ if(serviceIndex===0)return;
+ service.images.forEach(image=>{
+  const item=document.createElement('div');
+  item.className='popup-gallery-item';
+  const img=document.createElement('img');
+  img.src=image;
+  img.alt='Wheels Spark atliktų darbų nuotrauka '+(workGalleryGrid.children.length+1);
+  img.loading='lazy';
+  img.onerror=()=>{item.style.display='none'};
+  item.appendChild(img);
+  item.addEventListener('click',()=>{
+   viewerImage.src=image;
+   imageViewer.classList.add('open');
+  });
+  workGalleryGrid.appendChild(item);
+ });
+});
+// Papildoma nuotrauka bendroje darbų galerijoje.
+{
+ const image='https://drive.google.com/thumbnail?id=1wUTyemm-zTVNPTywJiuixhfM4JYA0HsS&sz=w1600';
+ const item=document.createElement('div');
+ item.className='popup-gallery-item';
+ const img=document.createElement('img');
+ img.src=image;
+ img.alt='Wheels Spark darbų nuotrauka';
+ img.loading='lazy';
+ img.onerror=()=>{item.style.display='none'};
+ item.appendChild(img);
+ item.addEventListener('click',()=>{
+  viewerImage.src=image;
+  imageViewer.classList.add('open');
+ });
+ workGalleryGrid.appendChild(item);
+}
+openWorkGalleryButton.addEventListener('click',()=>openModal('workGalleryModal'));
 
 const detailTitle=document.getElementById('detailTitle');
 const detailDescription=document.getElementById('detailDescription');
@@ -896,6 +1191,26 @@ openModal('serviceDetailModal');
 
 document.getElementById('closeViewer').addEventListener('click',()=>imageViewer.classList.remove('open'));
 imageViewer.addEventListener('click',event=>{if(event.target===imageViewer)imageViewer.classList.remove('open')});
+
+const quickPhoto=document.getElementById('quickPhoto');
+const quickFileName=document.getElementById('quickFileName');
+quickPhoto.addEventListener('change',()=>{
+ const file=quickPhoto.files&&quickPhoto.files[0];
+ quickFileName.textContent=file?('Pasirinkta nuotrauka: '+file.name):'Nuotrauka nepasirinkta';
+});
+document.getElementById('quickQuoteForm').addEventListener('submit',event=>{
+ event.preventDefault();
+ const name=document.getElementById('quickName').value.trim();
+ const contact=document.getElementById('quickContact').value.trim();
+ const service=document.getElementById('quickService').value;
+ const car=document.getElementById('quickCar').value.trim();
+ const message=document.getElementById('quickMessage').value.trim();
+ const photo=quickPhoto.files&&quickPhoto.files[0];
+ if(!name||!contact||!service){alert('Užpildykite vardą, kontaktą ir pasirinkite paslaugą.');return}
+ const subject=encodeURIComponent('Greita užklausa – '+service+' – '+name);
+ const body='Vardas: '+name+'\nKontaktas: '+contact+'\nPaslauga: '+service+'\nAutomobilis: '+(car||'Nenurodytas')+'\n\nAprašymas:\n'+(message||'Papildomos informacijos nepateikta')+'\n\n'+(photo?'Pasirinkta nuotrauka: '+photo.name+'\nPrašome pridėti nuotrauką prie šio laiško.':'Nuotrauka nepridėta.');
+ window.location.href='mailto:wheelsspark@gmail.com?subject='+subject+'&body='+encodeURIComponent(body);
+});
 
 document.getElementById('contactForm').addEventListener('submit',event=>{
 event.preventDefault();
